@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0f0f23">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <title>WikiVoice</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>WikiVoice</h1>
+      <p class="subtitle">Tap to record. Auto-saves to your wiki.</p>
+    </header>
+
+    <main>
+      <div class="status" id="status">Ready</div>
+      <div class="timer" id="timer">0:00</div>
+
+      <button class="record-btn" id="recordBtn" aria-label="Record">
+        <div class="record-icon" id="recordIcon"></div>
+        <div class="pulse-ring" id="pulseRing"></div>
+      </button>
+
+      <p class="hint" id="hint">Tap to start recording</p>
+
+      <div class="last-save" id="lastSave"></div>
+    </main>
+
+    <div class="setup-overlay" id="setupOverlay">
+      <div class="setup-card">
+        <h2>Setup</h2>
+        <p>Enter your bot token and chat ID to connect.</p>
+        <label for="tokenInput">Bot Token</label>
+        <input type="password" id="tokenInput" placeholder="Your Telegram bot token">
+        <label for="chatIdInput">Chat ID</label>
+        <input type="text" id="chatIdInput" placeholder="Your Telegram chat ID">
+        <button class="setup-btn" id="setupBtn">Connect</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
